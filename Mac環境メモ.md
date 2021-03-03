@@ -11,3 +11,6 @@ amanohiroya@PSSB pssb % pwd
 amanohiroya@PSSB pssb % ls
 myworld.py	playground.py	project.txt	venv
 ```
+
+# Atomでvenvを使う方法など
+https://venuschjp.blogspot.com/2018/08/atompython.html
