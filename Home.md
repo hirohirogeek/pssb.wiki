@@ -1,7 +1,7 @@
 Welcome to the pssb wiki!
 
 ## LINK
-
+[[Mac環境メモ]]
 
 ## テスト
 ```
