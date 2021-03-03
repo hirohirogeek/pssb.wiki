@@ -1,7 +1,9 @@
-# PostgreSQL を brew からインストールした。
+# PostgreSQL を brew からインストールする方法
+⇒適用済み
 https://qiita.com/ipepi/items/58dedbc0434fa9ea3b71
 
-# venv で Pythonの環境を構築した。
+# venv で Pythonの環境を構築
+⇒適用済み
 https://qiita.com/fiftystorm36/items/b2fd47cf32c7694adc2e
 
 構築パス
