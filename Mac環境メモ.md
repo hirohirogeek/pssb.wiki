@@ -23,3 +23,4 @@ atom-python-virtualenv とやらを使用するらしい
 
 ## Python + Google SpreadSheet
 https://qiita.com/164kondo/items/eec4d1d8fd7648217935
+Google Cloud Plathome から APIを提供してもらう流れ
