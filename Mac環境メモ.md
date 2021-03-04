@@ -14,9 +14,6 @@ amanohiroya@PSSB pssb % ls
 myworld.py	playground.py	project.txt	venv
 ```
 
-# Unity 双六
-https://befool.co.jp/blog/ayumegu/unity-study-sugoroku/
-
 # Atomでvenvを使う方法など
 https://venuschjp.blogspot.com/2018/08/atompython.html  
 
