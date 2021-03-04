@@ -30,6 +30,10 @@
 ![スーパースカラ](https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F591618%2F3b9b5155-67cb-2066-e311-c015809b8854.png?ixlib=rb-1.2.2&auto=format&gif-q=60&q=75&w=1400&fit=max&s=5ac0d6d9f726d9ae7b0b363c47f9eeea)
 
 
-＜所感＞
+＜所感など＞
 理解が足りていない箇所については、定期的にその用語でググる。
-2-2 アルゴリズム　はよく出る。基本は検証していけば解ける
+2-2 アルゴリズム　はよく出る。基本は検証していけば解ける  
+
+Instruction →　命令
+
+
