@@ -15,6 +15,13 @@ amanohiroya@PSSB pssb % pwd
 amanohiroya@PSSB pssb % ls
 myworld.py	playground.py	project.txt	venv
 ```
+```
+amanohiroya@PSSB pssb % source venv/bin/activate`
+(venv) amanohiroya@PSSB pssb % python`
+Python 3.8.2 (default, Jun  8 2021, 11:59:35) `
+[Clang 12.0.5 (clang-1205.0.22.11)] on darwin`
+Type "help", "copyright", "credits" or "license" for more information.`
+```
 
 ## Atomでvenvを使う方法など
 https://venuschjp.blogspot.com/2018/08/atompython.html  
